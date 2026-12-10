@@ -1,0 +1,194 @@
+{
+ "best": "Gradient Boosting",
+ "comp": {
+  "Linear (raw)": {
+   "CV RMSE": 6308.638,
+   "Train RMSE": 6266.165,
+   "Test RMSE": 5086.88,
+   "Test MAE": 3592.793,
+   "Train R\u00b2": 0.733,
+   "Test R\u00b2": 0.82,
+   "Overfit gap (RMSE)": -1179.285
+  },
+  "Linear + interaction/bands": {
+   "CV RMSE": 4685.398,
+   "Train RMSE": 4634.375,
+   "Test RMSE": 3376.746,
+   "Test MAE": 2014.378,
+   "Train R\u00b2": 0.854,
+   "Test R\u00b2": 0.921,
+   "Overfit gap (RMSE)": -1257.629
+  },
+  "Polynomial": {
+   "CV RMSE": 5130.583,
+   "Train RMSE": 4924.444,
+   "Test RMSE": 3911.415,
+   "Test MAE": 2599.643,
+   "Train R\u00b2": 0.835,
+   "Test R\u00b2": 0.894,
+   "Overfit gap (RMSE)": -1013.03
+  },
+  "Decision Tree": {
+   "CV RMSE": 4883.952,
+   "Train RMSE": 4597.103,
+   "Test RMSE": 3641.028,
+   "Test MAE": 2385.466,
+   "Train R\u00b2": 0.856,
+   "Test R\u00b2": 0.908,
+   "Overfit gap (RMSE)": -956.075
+  },
+  "Gradient Boosting": {
+   "CV RMSE": 4750.077,
+   "Train RMSE": 4388.215,
+   "Test RMSE": 3369.518,
+   "Test MAE": 2064.578,
+   "Train R\u00b2": 0.869,
+   "Test R\u00b2": 0.921,
+   "Overfit gap (RMSE)": -1018.697
+  }
+ },
+ "ablation": {
+  "All factors": {
+   "Test RMSE": 3369.518,
+   "Test MAE": 2064.578,
+   "Test R\u00b2": 0.921,
+   "\u0394RMSE vs all": 0.0,
+   "\u0394RMSE %": 0.0
+  },
+  "Drop sex": {
+   "Test RMSE": 3367.281,
+   "Test MAE": 2056.08,
+   "Test R\u00b2": 0.921,
+   "\u0394RMSE vs all": -2.237,
+   "\u0394RMSE %": -0.066
+  },
+  "Drop region": {
+   "Test RMSE": 3346.419,
+   "Test MAE": 2052.554,
+   "Test R\u00b2": 0.922,
+   "\u0394RMSE vs all": -23.099,
+   "\u0394RMSE %": -0.686
+  },
+  "Drop age": {
+   "Test RMSE": 5197.011,
+   "Test MAE": 4017.788,
+   "Test R\u00b2": 0.813,
+   "\u0394RMSE vs all": 1827.493,
+   "\u0394RMSE %": 54.236
+  },
+  "Drop sex + region": {
+   "Test RMSE": 3336.688,
+   "Test MAE": 2042.83,
+   "Test R\u00b2": 0.923,
+   "\u0394RMSE vs all": -32.83,
+   "\u0394RMSE %": -0.974
+  },
+  "Drop age + sex + region": {
+   "Test RMSE": 5211.541,
+   "Test MAE": 4065.667,
+   "Test R\u00b2": 0.812,
+   "\u0394RMSE vs all": 1842.023,
+   "\u0394RMSE %": 54.667
+  }
+ },
+ "baseline_group_table": {
+  "non-smoker / normal": {
+   "n": 43.0,
+   "mean actual": 6431.2,
+   "mean residual": 1729.3,
+   "% of cost under-priced": 26.9
+  },
+  "non-smoker / obese": {
+   "n": 97.0,
+   "mean actual": 8617.8,
+   "mean residual": -2101.0,
+   "% of cost under-priced": -24.4
+  },
+  "non-smoker / overweight": {
+   "n": 71.0,
+   "mean actual": 7777.1,
+   "mean residual": 349.3,
+   "% of cost under-priced": 4.5
+  },
+  "non-smoker / underweight": {
+   "n": 2.0,
+   "mean actual": 12369.6,
+   "mean residual": 3054.9,
+   "% of cost under-priced": 24.7
+  },
+  "smoker / normal": {
+   "n": 9.0,
+   "mean actual": 21056.4,
+   "mean residual": -8696.5,
+   "% of cost under-priced": -41.3
+  },
+  "smoker / obese": {
+   "n": 30.0,
+   "mean actual": 41049.9,
+   "mean residual": 7377.7,
+   "% of cost under-priced": 18.0
+  },
+  "smoker / overweight": {
+   "n": 14.0,
+   "mean actual": 23773.7,
+   "mean residual": -8179.5,
+   "% of cost under-priced": -34.4
+  },
+  "smoker / underweight": {
+   "n": 2.0,
+   "mean actual": 16739.5,
+   "mean residual": -11281.4,
+   "% of cost under-priced": -67.4
+  }
+ },
+ "gb_group_table": {
+  "non-smoker / normal": {
+   "n": 43.0,
+   "mean actual": 6431.2,
+   "mean residual": -416.3,
+   "% of cost under-priced": -6.5
+  },
+  "non-smoker / obese": {
+   "n": 97.0,
+   "mean actual": 8617.8,
+   "mean residual": -1105.7,
+   "% of cost under-priced": -12.8
+  },
+  "non-smoker / overweight": {
+   "n": 71.0,
+   "mean actual": 7777.1,
+   "mean residual": -615.4,
+   "% of cost under-priced": -7.9
+  },
+  "non-smoker / underweight": {
+   "n": 2.0,
+   "mean actual": 12369.6,
+   "mean residual": -370.5,
+   "% of cost under-priced": -3.0
+  },
+  "smoker / normal": {
+   "n": 9.0,
+   "mean actual": 21056.4,
+   "mean residual": -367.0,
+   "% of cost under-priced": -1.7
+  },
+  "smoker / obese": {
+   "n": 30.0,
+   "mean actual": 41049.9,
+   "mean residual": 340.7,
+   "% of cost under-priced": 0.8
+  },
+  "smoker / overweight": {
+   "n": 14.0,
+   "mean actual": 23773.7,
+   "mean residual": 413.7,
+   "% of cost under-priced": 1.7
+  },
+  "smoker / underweight": {
+   "n": 2.0,
+   "mean actual": 16739.5,
+   "mean residual": -2583.6,
+   "% of cost under-priced": -15.4
+  }
+ }
+}
