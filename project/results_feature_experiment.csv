@@ -1,5 +1,0 @@
-Model,n_features,CV RMSE,Test RMSE,Test MAE,Test R²
-A  Baseline,8,6308.638,5086.88,3592.793,0.82
-B  + smoker×BMI,9,5093.214,3905.647,2593.959,0.894
-C  + BMI bands,11,6243.695,5110.953,3711.013,0.819
-D  + smoker×BMI + smoker×obese + bands,13,4685.398,3376.746,2014.378,0.921
